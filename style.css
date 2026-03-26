@@ -1,0 +1,34 @@
+.body{
+ color: red;
+}
+.all{
+    display:flex;
+    justify-content: center;
+    
+}
+.dark{
+    width: 10%;
+    height: 10%;
+    background-color: black;
+    color: white;
+}
+.all2{
+    display: flex;
+    justify-content: center;
+    gap: 1Opx;
+}
+.all2{
+    display: flex;
+    justify-content: center;
+    gap: 1Opx;
+}
+.card {
+  background: rgb(189, 22, 22);
+  color: black;
+  padding: 20px;
+}
+
+.noir {
+  background: black;
+  color: white;
+}
